@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Registro — Versión A (Parkinson + Tesler)</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<nav class="ab-switch" aria-label="Cambiar versión">
+  <a href="index.html" data-page="A" aria-label="Ir a Versión A">A</a>
+  <a href="version-b-registro.html" data-page="B" aria-label="Ir a Versión B">B</a>
+</nav>
+<body>
+  <main class="wrap">
+    <section class="card" aria-labelledby="title">
+      <h1 id="title">Crear cuenta</h1>
+      <p class="sub">Versión A — Interfaz clara, usable y accesible aplicando <strong>Ley de Parkinson</strong> y <strong>Ley de Tesler</strong>.</p>
+
+      <form id="form" novalidate>
+        <div class="row">
+          <div class="field">
+            <label for="name">Nombre</label>
+            <input id="name" name="name" type="text" autocomplete="name" inputmode="text" placeholder="Ej: Ana Pérez" required autofocus>
+            <div id="name-err" class="errors" aria-live="polite"></div>
+          </div>
+          <div class="field">
+            <label for="email">Email</label>
+            <input id="email" name="email" type="email" autocomplete="email" inputmode="email" placeholder="ana@gmail.com" required>
+            <div id="email-err" class="errors" aria-live="polite"></div>
+          </div>
+        </div>
+
+        <div class="row">
+          <div class="field">
+            <label for="password">Contraseña</label>
+            <div class="control">
+              <input id="password" name="password" type="password" autocomplete="new-password" required>
+              <button type="button" class="eye" aria-label="Mostrar u ocultar contraseña" data-toggle-password>👁️</button>
+            </div>
+            <!-- Quitamos reglas “en vivo” -->
+            <div id="password-err" class="errors" aria-live="polite"></div>
+          </div>
+          <div class="field">
+            <label for="confirm">Confirmar contraseña</label>
+            <div class="control">
+              <input id="confirm" name="confirm" type="password" autocomplete="new-password" required>
+              <button type="button" class="eye" aria-label="Mostrar u ocultar confirmación" data-toggle-password>👁️</button>
+            </div>
+            <div id="confirm-err" class="errors" aria-live="polite"></div>
+          </div>
+        </div>
+
+        <div class="footer">
+          <span class="hint">Al crear tu cuenta aceptás los Términos y la Política de Privacidad.</span>
+          <!-- Botón SIEMPRE habilitado; validamos al enviar -->
+          <button id="submit" type="submit">Crear cuenta</button>
+        </div>
+
+        <p id="success" class="success" role="status" aria-live="polite">
+          ¡Cuenta creada con éxito! Te enviamos un correo de confirmación.
+        </p>
+      </form>
+    </section>
+  </main>
+
+  <script src="script.js" defer></script>
+</body>
+</html>

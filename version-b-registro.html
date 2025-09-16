@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Registro — Versión B (rompe Parkinson + Tesler)</title>
+  <link rel="stylesheet" href="style-b.css">
+</head>
+<nav class="ab-switch" aria-label="Cambiar versión">
+  <a href="index.html" data-page="A" aria-label="Ir a Versión A">A</a>
+  <a href="version-b-registro.html" data-page="B" aria-label="Ir a Versión B">B</a>
+</nav>
+
+<!-- ...head igual... -->
+<body>
+  <!-- (opcional) poné el switch A/B dentro del <body> para HTML válido -->
+  <nav class="ab-switch" aria-label="Cambiar versión">
+    <a href="index.html" data-page="A" aria-label="Ir a Versión A">A</a>
+    <a href="version-b-registro.html" data-page="B" aria-label="Ir a Versión B">B</a>
+  </nav>
+
+  <main class="wrap">
+    <section class="card" aria-labelledby="titleB">
+      <h1 id="titleB">Crear cuenta (Versión B)</h1>
+      <p class="sub">En esta versión <strong>rompemos</strong> a propósito la Ley de Parkinson y la Ley de Tesler para comparar.</p>
+
+      <form id="formB" novalidate>
+        <div class="row extra">
+          <div class="field">
+            <label for="nombre">Nombre</label>
+            <input id="nombre" name="nombre" type="text" placeholder="Ej: Ana" required>
+            <div id="nombre-errB" class="errors" aria-live="polite"></div>
+          </div>
+          <div class="field">
+            <label for="segundo">Segundo nombre</label>
+            <input id="segundo" name="segundo" type="text" placeholder="(opcional)">
+          </div>
+        </div>
+
+        <div class="row extra">
+          <div class="field">
+            <label for="apellido">Apellido</label>
+            <input id="apellido" name="apellido" type="text" placeholder="Pérez" required>
+            <div id="apellido-errB" class="errors" aria-live="polite"></div>
+          </div>
+          <div class="field">
+            <label for="usuario">Usuario</label>
+            <input id="usuario" name="usuario" type="text" placeholder="anap1234">
+            <div id="usuario-errB" class="errors" aria-live="polite"></div>
+          </div>
+        </div>
+
+        <!-- ...los bloques “extra” intermedios quedan igual... -->
+
+        <div class="row extra">
+          <div class="field">
+            <label for="cp">Código postal</label>
+            <input id="cp" name="cp" type="text" placeholder="C1000">
+              <div id="cp-errB" class="errors" aria-live="polite"></div>
+
+          </div>
+          <div class="field">
+            <label for="emailB">Email</label>
+            <input id="emailB" name="emailB" type="text" placeholder="tu correo">
+            <div id="emailB-err" class="errors" aria-live="polite"></div>
+          </div>
+        </div>
+
+        <div class="row">
+          <div class="field">
+            <label for="passwordB">Contraseña</label>
+            <div class="control">
+              <input id="passwordB" name="passwordB" type="password" aria-describedby="pw-hint">
+              <button type="button" class="eye" aria-label="Mostrar u ocultar contraseña" data-toggle-password>👁️</button>
+            </div>
+            <div id="passwordB-err" class="errors" aria-live="polite"></div>
+            <!-- anti-pattern: hint vago y oculto (el tour lo muestra temporalmente) -->
+            <div id="pw-hint" class="hint hidden">La contraseña debe cumplir con criterios internos.</div>
+          </div>
+          <div class="field">
+            <label for="confirmB">Confirmar contraseña</label>
+            <div class="control">
+              <input id="confirmB" name="confirmB" type="password" aria-describedby="confirm-errB">
+              <button type="button" class="eye" aria-label="Mostrar u ocultar confirmación" data-toggle-password>👁️</button>
+            </div>
+            <div id="confirm-errB" class="errors" aria-live="polite"></div>
+          </div>
+        </div>
+
+        <div class="footer footer-bad">
+          <button id="submitB" type="submit">Enviar</button>
+        </div>
+
+        <p id="successB" class="success" role="status" aria-live="polite" style="display:none;">(Debería aparecer algo aquí…)</p>
+      </form>
+    </section>
+  </main>
+
+  <script src="script-b.js" defer></script>
+</body>
+</html>
